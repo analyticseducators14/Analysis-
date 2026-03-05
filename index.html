@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Analytics Educators</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+overflow-x:hidden;
+}
+
+/* PARTICLES BACKGROUND */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#f5d27b;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav li{
+cursor:pointer;
+transition:0.3s;
+}
+
+nav li:hover{
+color:#f5d27b;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+}
+
+.hero h1{
+font-size:60px;
+background:linear-gradient(90deg,#f5d27b,#ffffff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:20px;
+max-width:700px;
+opacity:0.8;
+}
+
+/* SECTION */
+
+section{
+padding:120px 80px;
+}
+
+.section-title{
+font-size:40px;
+margin-bottom:60px;
+text-align:center;
+}
+
+/* GLASS CARD */
+
+.glass{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+backdrop-filter:blur(20px);
+border-radius:20px;
+padding:30px;
+transition:0.4s;
+}
+
+.glass:hover{
+transform:translateY(-10px);
+}
+
+/* COURSE GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:70px;
+flex-wrap:wrap;
+}
+
+.stat h2{
+font-size:45px;
+color:#f5d27b;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin-top:10px;
+opacity:0.8;
+}
+
+/* CHATBOT */
+
+.chatbot{
+position:fixed;
+bottom:25px;
+right:25px;
+width:280px;
+height:360px;
+background:#111;
+border-radius:15px;
+display:flex;
+flex-direction:column;
+overflow:hidden;
+box-shadow:0 0 25px rgba(0,0,0,0.5);
+}
+
+.chat-header{
+background:#f5d27b;
+color:black;
+padding:10px;
+font-weight:600;
+}
+
+.chat-messages{
+flex:1;
+padding:10px;
+overflow:auto;
+font-size:14px;
+}
+
+.chat-input{
+display:flex;
+}
+
+.chat-input input{
+flex:1;
+border:none;
+padding:10px;
+}
+
+.chat-input button{
+border:none;
+padding:10px;
+background:#f5d27b;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+
+<div class="logo">AE</div>
+
+<ul>
+<li>Home</li>
+<li>Programs</li>
+<li>Technology</li>
+<li>Dashboard</li>
+<li>Contact</li>
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<h1>Analytics Educators</h1>
+
+<p>
+A modern technology learning platform designed for future innovators.
+We provide structured training in Python, Machine Learning, Artificial
+Intelligence, Excel Automation, Java, and modern Web Development.
+</p>
+
+</div>
+
+<section>
+
+<h2 class="section-title">Programs</h2>
+
+<div class="grid">
+
+<div class="glass">
+<h3>Python</h3>
+<p>
+Python is one of the most powerful and versatile programming languages in the
+modern technology ecosystem. Our Python program focuses on building strong
+foundations in programming logic, automation, and real-world problem solving.
+Students learn how Python is used in industries such as data science,
+cybersecurity, AI development, and software engineering.
+</p>
+</div>
+
+<div class="glass">
+<h3>Machine Learning</h3>
+<p>
+Machine Learning is transforming industries by enabling computers to learn
+from data and make intelligent decisions. This program introduces students
+to predictive models, data analysis, and real-world ML applications used in
+finance, healthcare, and technology companies.
+</p>
+</div>
+
+<div class="glass">
+<h3>Excel Automation</h3>
+<p>
+Excel is one of the most widely used tools in the corporate world. Our
+Excel Automation course teaches advanced formulas, dashboards, VBA
+automation, and data visualization techniques that help businesses make
+better decisions using data.
+</p>
+</div>
+
+<div class="glass">
+<h3>Java</h3>
+<p>
+Java remains one of the most powerful programming languages for enterprise
+applications. This course teaches object-oriented programming concepts,
+software development practices, and modern Java frameworks used in large
+technology systems.
+</p>
+</div>
+
+<div class="glass">
+<h3>Artificial Intelligence</h3>
+<p>
+Artificial Intelligence represents the next frontier of computing. Students
+explore neural networks, natural language processing, and intelligent
+automation systems that power modern technology products and services.
+</p>
+</div>
+
+<div class="glass">
+<h3>Web Development</h3>
+<p>
+Web development focuses on building modern, responsive, and interactive
+websites using the latest technologies. Students learn how professional
+technology companies design and build scalable web platforms.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Platform Statistics</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>6+</h2>
+<p>Technology Domains</p>
+</div>
+
+<div class="stat">
+<h2>100+</h2>
+<p>Students</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Projects</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<p>Email: taxanadhya2@gmail.com</p>
+<p>Phone: 9830413433</p>
+
+</section>
+
+<div class="chatbot">
+
+<div class="chat-header">AI Assistant</div>
+
+<div class="chat-messages" id="messages">
+Hello! Ask about our technology programs.
+</div>
+
+<div class="chat-input">
+<input id="input" placeholder="Ask something">
+<button onclick="send()">Send</button>
+</div>
+
+</div>
+
+<script>
+
+function send(){
+
+let input=document.getElementById("input")
+let msg=input.value
+
+if(msg==="") return
+
+let box=document.getElementById("messages")
+
+box.innerHTML+="<div>You: "+msg+"</div>"
+
+let reply="We offer Python, Machine Learning, Artificial Intelligence, Java, Excel Automation and Web Development programs."
+
+box.innerHTML+="<div>AI: "+reply+"</div>"
+
+input.value=""
+box.scrollTop=box.scrollHeight
+
+}
+
+/* PARTICLES BACKGROUND */
+
+particlesJS("particles-js",{
+
+particles:{
+
+number:{value:80},
+
+size:{value:3},
+
+move:{speed:1},
+
+line_linked:{
+enable:true,
+distance:150,
+color:"#f5d27b",
+opacity:0.4,
+width:1
+}
+
+}
+
+})
+
+</script>
+
+</body>
+</html>
